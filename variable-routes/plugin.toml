@@ -1,0 +1,14 @@
+id = "restful-toolkit.variable-routes"
+name = "Variable Routes"
+version = "0.1.0"
+description = "Endpoint search that treats {path} variables as concrete segments. Adds an Endpoints (vars) tab to Search Everywhere."
+categories = ["frameworks"]
+engines.openidea = "^1.21"
+wasm = "dist/plugin.wasm"
+
+[capabilities]
+required = ["project.read", "events"]
+
+[[contributes.searchCategories]]
+id = "routes"
+title = "Endpoints (vars)"
